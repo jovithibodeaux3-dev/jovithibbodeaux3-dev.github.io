@@ -39,6 +39,8 @@ createPlatform(1300, 200, 20, 20, 20, "red")
     // TODO 3 - Create Collectables
 createCollectable("max", 1350, 50)
 createCollectable("diamond", 200, 170, 0.5, 0.7)
+createCollectable("mark", 1300, 20)
+createCollectable("ruby", 150, 100, 0.7, 0.5)
 
     
     // TODO 4 - Create Cannons
